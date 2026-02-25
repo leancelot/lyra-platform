@@ -1,0 +1,34 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de ambiente
+.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
+
+# PostgreSQL local (Termux)
+data/
+pgdata/
+
+# IDE
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.swp
+*.swo
